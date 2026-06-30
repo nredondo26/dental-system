@@ -1,0 +1,17 @@
+<?php return [
+    'title'        => 'Medicamentos',
+    'new'          => 'Nuevo Medicamento',
+    'edit'         => 'Editar Medicamento',
+    'name'         => 'Nombre',
+    'generic_name' => 'Nombre Genérico',
+    'presentation' => 'Presentación',
+    'category'     => 'Categoría',
+    'unit'         => 'Unidad',
+    'unit_cost'    => 'Costo Unitario',
+    'notes'        => 'Notas',
+    'active'       => 'Activo',
+    'created'      => 'Medicamento creado correctamente.',
+    'updated'      => 'Medicamento actualizado correctamente.',
+    'deleted'      => 'Medicamento eliminado correctamente.',
+    'search_hint'  => 'Buscar medicamento por nombre...',
+];

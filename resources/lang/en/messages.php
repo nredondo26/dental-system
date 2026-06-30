@@ -1,0 +1,20 @@
+<?php
+return [
+    'success' => 'Operation completed successfully.',
+    'error' => 'An error occurred, please try again.',
+    'patient_created' => 'Patient registered successfully.', 'patient_updated' => 'Patient updated.', 'patient_deleted' => 'Patient deleted.',
+    'record_updated' => 'Clinical record updated.', 'image_uploaded' => 'Image uploaded.',
+    'appointment_created' => 'Appointment scheduled.', 'appointment_updated' => 'Appointment updated.', 'appointment_deleted' => 'Appointment deleted.',
+    'invoice_created' => 'Invoice created.', 'invoice_deleted' => 'Invoice deleted.', 'payment_registered' => 'Payment registered.',
+    'user_created' => 'User created.', 'user_updated' => 'User updated.',
+    'clinic_created' => 'Clinic created.', 'clinic_updated' => 'Clinic updated.', 'settings_saved' => 'Settings saved.',
+    'treatment_plan_created' => 'Treatment plan created.', 'treatment_plan_updated' => 'Treatment plan updated.', 'treatment_plan_deleted' => 'Treatment plan deleted.',
+    'treatment_saved' => 'Treatment saved.',
+    'treatment_added_to_plan' => 'Treatment added to plan.', 'treatment_removed_from_plan' => 'Treatment removed from plan.',
+    'treatment_plan_accepted' => 'Treatment plan accepted.', 'treatment_plan_rejected' => 'Treatment plan rejected.',
+    'invoice_created_from_plan' => 'Invoice created from treatment plan.',
+    'prescription_created' => 'Prescription created.', 'prescription_deleted' => 'Prescription deleted.',
+    'service_created' => 'Service created.', 'service_updated' => 'Service updated.', 'service_deleted' => 'Service deleted.',
+    'item_created' => 'Item created.', 'item_updated' => 'Item updated.', 'item_deleted' => 'Item deleted.',
+    'movement_registered' => 'Inventory movement registered.',
+];
